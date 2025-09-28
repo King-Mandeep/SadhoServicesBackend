@@ -1,0 +1,1 @@
+ALTER TABLE `guest_arch` MODIFY COLUMN `password` varchar(255);

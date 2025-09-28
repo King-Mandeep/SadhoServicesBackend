@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1757161291899,
+      "tag": "0000_charming_captain_flint",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1757962178019,
+      "tag": "0001_cheerful_dorian_gray",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1757962551820,
+      "tag": "0002_dazzling_molecule_man",
+      "breakpoints": true
+    }
+  ]
+}
